@@ -1,60 +1,69 @@
+<h1 align="center">Fernando Deras</h1>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Hola+soy+Fernando" alt="header"/>
+  Ingeniero en Software · Desarrollador Full Stack · Análisis de Datos<br/>
+  Durango, México
 </p>
-🎓 Ingeniero en Software con pasión por construir soluciones completas que realmente impacten. Me especializo en desarrollo <b>FullStack</b>, con fuerte enfoque en aplicaciones móviles usando <b>React Native</b>, y backend robusto en <b>Node.js</b>, <b>Laravel</b>, y <b>CodeIgniter</b>.
 
-🧠 Me encanta trabajar con **bases de datos relacionales**, escribir **código limpio**, y diseñar experiencias de usuario que sean fluidas, funcionales y visualmente atractivas. También disfruto **optimizar procesos**, automatizar tareas, y explorar las posibilidades de la **inteligencia artificial** y el **análisis de datos**.
-
-🧰 Mis herramientas favoritas:
-- React Native, React, TailwindCSS
-- Node.js, Laravel, CodeIgniter
-- SQL Server, MySQL, API REST
-- Python + Selenium para automatización
-  
-🎮 Gamer casual, fan de los crossovers, y creador de ideas como *ajedrez + roguelike + dados*. También me gusta mezclar lógica con diseño visual — ¡y un poco de caos organizado nunca hace daño!
-
-📬 ¿Charlamos? Siempre estoy abierto a colaborar, aprender y crear cosas épicas.
-
-## 🚀 Tech Stack & Herramientas
-
-![React Native](https://img.shields.io/badge/-React%20Native-20232A?style=flat&logo=react)  
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript)  
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js)  
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker)  
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws)  
+<p align="center">
+  <a href="https://www.linkedin.com/in/fernando-abraham-deras-0358b41bb"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:TU_CORREO"><img src="https://img.shields.io/badge/Email-333333?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
-## 📊 Estadísticas de GitHub
+## Sobre mí
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=FernandoDeras&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=FernandoDeras&layout=compact&theme=radical)  
-[![Streak](https://streak-stats.demolab.com/?user=FernandoDeras&theme=dark)](https://git.io/streak-stats)
+Construyo sistemas completos para operación real: aplicaciones móviles en **React Native**, backends en **Node.js** y **Laravel**, y bases de datos en **SQL Server** que soportan procesos diarios de una universidad y una librería.
+
+Trabajo de punta a punta: diseño de base de datos, APIs, integración con hardware y servicios externos (control de acceso Hikvision, pagos CoDi, facturación CFDI), despliegue y administración de servidores.
+
+Maestría en **Análisis y Visualización de Datos (Big Data)** por UNIR.
+
+## Stack
+
+**Frontend y móvil**
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+
+**Backend**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat&logo=codeigniter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+**Datos**
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+
+**Infraestructura**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat&logo=pm2&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+## Proyectos
+
+> La mayoría son sistemas en producción con código privado. Describo el problema y lo que resuelven.
+
+| Proyecto | Qué resuelve | Stack |
+|---|---|---|
+| **App móvil escolar** | Acceso a campus, pagos CoDi, escaneo de códigos y notificaciones para estudiantes | React Native, Node.js, SQL Server |
+| **Control de acceso Hikvision** | Integración con API de Hikvision para gestión de torniquetes y turnos | Node.js, C# |
+| **Pagos CoDi** | Referencias QR dinámicas con vencimiento y conciliación automática bancaria | Node.js, SQL Server |
+| **CRM y control escolar** | Accesos, inventario, libros y pagos en un solo sistema | CodeIgniter, MySQL, SQL Server |
+| **Inventario de librería** | Carga desde XML de CFDI, enriquecimiento de libros por ISBN y control de estado | React, Laravel, OpenLibrary API |
+| **Automatización REPSE** | Extracción masiva de datos de portales oficiales a Excel | Python, Selenium |
+| **Usuarios y permisos** | Roles, permisos y autenticación JWT compartida entre web y móvil | Laravel, Spatie, JWT |
+| **Despliegue continuo** | Deploy automatizado por SSH con monitoreo de procesos | GitHub Actions, PM2 |
+
+## Actividad
+
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=FernandoDeras&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FernandoDeras&layout=compact&hide_border=true&theme=transparent" alt="Lenguajes"/>
+</p>
 
 ---
 
-## 🛠 Proyectos destacados
-| Proyecto | Descripción | Tech stack |
-|---------|-------------|-------------|
-| **📚 CRM Y Control Escolar** | Sistema escolar con módulos de accesos, libros, inventario y pagos |![CodeIgniter](https://img.shields.io/badge/CodeIgniter-E44D26?style=flat&logo=codeigniter&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white) |
-| **🤖 REPSE Automation** | Script con Selenium para extracción masiva de datos de portales oficiales | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white) |
-| **📖 Sistema  de Inventario para Libreria** | Sistema de libros con lectura de XML, enriquecimiento por ISBN y control de estado | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Laravel](https://img.shields.io/badge/Laravel-F72C1F?style=flat&logo=laravel&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white) ![OpenLibrary](https://img.shields.io/badge/OpenLibrary-0072C6?style=flat&logo=bookstack&logoColor=white) |
-| **🚪 Turnos Hikvision** | Integración con API de Hikvision para control de torniquetes físicos | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white) ![Hikvision](https://img.shields.io/badge/Hikvision-E60012?style=flat&logoColor=white) |
-| **💸 Pagos CoDi** | Generación de referencias QR dinámicas con vencimiento y conciliación automática | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white) ![Scotiabank](https://img.shields.io/badge/Scotiabank-DD052B?style=flat&logoColor=white) |
-| **📷 Escáner de Barras con Cámara** | Función móvil para escaneo de códigos, toma de fotos y carga en tiempo real | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat&logo=axios&logoColor=white) |
-| **🔐 Gestión de Usuarios** | Módulo con roles, permisos y autenticación JWT para apps móviles y web | ![Laravel](https://img.shields.io/badge/Laravel-F72C1F?style=flat&logo=laravel&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white) ![Spatie](https://img.shields.io/badge/Spatie_Permissions-FF3366?style=flat&logoColor=white) |
-| **⚙️ CI/CD Pipelines** | Automatización de despliegues seguros con monitoreo y control remoto | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white) ![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat&logo=nodedotjs&logoColor=white) ![SSH](https://img.shields.io/badge/SSH-333333?style=flat&logo=gnubash&logoColor=white) |
-| **📲 App Movil** | App móvil escolar con control de acceso, pagos CoDi, escaneo de códigos y notificaciones | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white) ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat&logo=axios&logoColor=white) ![Hikvision](https://img.shields.io/badge/Hikvision-E60012?style=flat&logoColor=white) |
-
-
----
-
-## 🌐 Conectemos
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fernando-blue)](https://linkedin.com/in/www.linkedin.com/in/fernando-abraham-deras-0358b41bb)  
-[![Twitter](https://img.shields.io/badge/Twitter-@tuUsuario-1DA1F2)](https://twitter.com/tuUsuario)  
-[![Website](https://img.shields.io/badge/Web-Fernando.dev-brightgreen)](https://fernando.dev)
-
----
-
-> “Si no te la juegas, pa´ que juegas!” 🚀
+<p align="center"><i>"Si no te la juegas, ¿pa' qué juegas?"</i></p>
